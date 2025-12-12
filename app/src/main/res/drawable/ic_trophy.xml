@@ -1,0 +1,57 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Cup Body -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="
+            M17,3H7
+            C6.45,3 6,3.45 6,4V7
+            C6,10.31 8.69,13 12,13
+            C15.31,13 18,10.31 18,7V4
+            C18,3.45 17.55,3 17,3Z" />
+
+    <!-- Left Handle -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="
+            M6,5H4
+            C4,9 6,12 9,12V10
+            C7.34,10 6,8.21 6,5Z" />
+
+    <!-- Right Handle -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="
+            M18,5H20
+            C20,9 18,12 15,12V10
+            C16.66,10 18,8.21 18,5Z" />
+
+    <!-- Stem -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="
+            M13,14H11
+            C10.45,14 10,14.45 10,15V17H14V15
+            C14,14.45 13.55,14 13,14Z" />
+
+    <!-- Base Top -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="
+            M16,18H8
+            C7.45,18 7,18.45 7,19V20H17V19
+            C17,18.45 16.55,18 16,18Z" />
+
+    <!-- Base Bottom -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="
+            M7,20H17V21
+            C17,21.55 16.55,22 16,22H8
+            C7.45,22 7,21.55 7,21V20Z" />
+
+</vector>

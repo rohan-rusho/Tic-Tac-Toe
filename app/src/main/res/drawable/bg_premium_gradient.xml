@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base Gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="-90"
+                android:startColor="@color/colorScreenBackgroundTop"
+                android:endColor="@color/colorScreenBackgroundBottom"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Decorative Shapes -->
+    <item
+        android:left="-100dp"
+        android:top="-100dp"
+        android:right="250dp"
+        android:bottom="400dp">
+        <shape android:shape="oval">
+            <solid android:color="#080A6CFF" />
+        </shape>
+    </item>
+
+    <item
+        android:left="200dp"
+        android:top="500dp"
+        android:right="-150dp"
+        android:bottom="-150dp">
+        <shape android:shape="oval">
+            <solid android:color="#0CBFD9FF" />
+        </shape>
+    </item>
+</layer-list>

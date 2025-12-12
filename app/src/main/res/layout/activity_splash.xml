@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_premium_gradient"
+    android:gravity="center">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- LOGO -->
+        <ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/logo"
+            android:layout_marginBottom="20dp" />
+
+        <!-- APP NAME (Typing animation) -->
+        <TextView
+            android:id="@+id/appNameText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-black"
+            android:textColor="#1A2B50"
+            android:shadowColor="#33000000"
+            android:shadowRadius="6"
+            android:shadowDx="0"
+            android:shadowDy="2"
+            android:layout_marginTop="8dp" />
+
+        <!-- SUBTITLE (Visible + Animated + Shadow) -->
+        <TextView
+            android:id="@+id/subtitleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Made by DOLA with ❤️"
+            android:textSize="16sp"
+            android:textColor="#243B61"
+            android:shadowColor="#33000000"
+            android:shadowRadius="4"
+            android:shadowDx="0"
+            android:shadowDy="1"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+
+</RelativeLayout>

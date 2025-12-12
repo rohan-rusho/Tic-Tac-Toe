@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_premium_gradient"
+    android:fitsSystemWindows="true"
+    tools:context=".GameActivity">
+
+    <!-- Top Turn Indicator -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/turnIndicatorCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="8dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingStart="24dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="12dp">
+
+            <ImageView
+                android:id="@+id/playerIcon"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_player_x" />
+
+            <TextView
+                android:id="@+id/turnTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:fontFamily="sans-serif-black"
+                android:text="Player X's Turn"
+                android:textColor="@color/colorPrimary"
+                android:textSize="18sp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Game Board -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="12dp">
+
+        <GridLayout
+            android:id="@+id/gameBoard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:columnCount="3"
+            android:padding="10dp"
+            android:rowCount="3">
+
+            <Button style="@style/BoardCell" android:id="@+id/cell_00"/>
+            <Button style="@style/BoardCell" android:id="@+id/cell_01"/>
+            <Button style="@style/BoardCell" android:id="@+id/cell_02"/>
+            <Button style="@style/BoardCell" android:id="@+id/cell_10"/>
+            <Button style="@style/BoardCell" android:id="@+id/cell_11"/>
+            <Button style="@style/BoardCell" android:id="@+id/cell_12"/>
+            <Button style="@style/BoardCell" android:id="@+id/cell_20"/>
+            <Button style="@style/BoardCell" android:id="@+id/cell_21"/>
+            <Button style="@style/BoardCell" android:id="@+id/cell_22"/>
+
+        </GridLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Bottom Controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="24dp">
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/backButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:src="@drawable/ic_back"
+            app:backgroundTint="@color/white"
+            app:elevation="8dp" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/hintButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_hint"
+            app:backgroundTint="@color/colorAccentYellow"
+            app:elevation="8dp" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/restartButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:src="@drawable/ic_replay"
+            app:backgroundTint="@color/white"
+            app:elevation="8dp" />
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_premium_gradient"
+    android:fitsSystemWindows="true"
+    tools:context=".MainActivity">
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/settingsButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:src="@drawable/ic_settings"
+        app:backgroundTint="@color/white"
+        app:elevation="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:text="Tic Tac Toe"
+            android:textColor="@color/colorPrimary"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="48dp"
+            android:text="Play • Compete • Improve"
+            android:textColor="@color/colorTextSecondary"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/onePlayerButton"
+            style="@style/PremiumPillButton"
+            android:drawableStart="@drawable/ic_play"
+            android:text="One Player" />
+
+        <Button
+            android:id="@+id/twoPlayersButton"
+            style="@style/PremiumPillButton"
+            android:layout_marginTop="16dp"
+            android:drawableStart="@drawable/ic_play"
+            android:text="Two Players" />
+
+        <Button
+            android:id="@+id/historyButton"
+            style="@style/PremiumPillButton"
+            android:layout_marginTop="16dp"
+            android:drawableStart="@drawable/ic_history"
+            android:text="History" />
+
+        <Button
+            android:id="@+id/exitButton"
+            style="@style/PremiumPillButton"
+            android:layout_marginTop="16dp"
+            android:drawableStart="@drawable/ic_exit"
+            android:text="Exit App" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/highScoreTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Highest Score: 0"
+            android:textColor="@color/gray"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/totalGamesTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Games Played: 0"
+            android:textColor="@color/gray"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+</RelativeLayout>
