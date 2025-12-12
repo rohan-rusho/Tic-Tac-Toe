@@ -18,7 +18,7 @@ Here is a visual walkthrough of the app. The UI is designed to be clean, intuiti
 | **Game Screen (vs Bot)** | **Winning Glow Animation** | **Game Over Dialog (Win)** |
 | <img src="./SS/7.png" width="250"> | <img src="./SS/8.png" width="250"> | <img src="./SS/9.png" width="250"> |
 | **History Screen** | **Detailed Match History** | **Premium Settings** |
-| <img src="./SS/10.png" width="250">| <img src="./SS/11.png" width="250">| <img src="./SS/12.png" width="250">|
+| <img src="./SS/10.png" width="250">| <img src="./SS/11.png" width="250">| <img src="./SS/12.jpg" width="250">|
 | **How to Play** | **Feedback Form** | **Success Dialog** |
 
 ---
